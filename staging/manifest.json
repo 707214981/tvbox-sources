@@ -10,7 +10,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 1,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-14T00:40:38Z"
  },
@@ -19,45 +19,45 @@
   "source": "best-fan/iptv-sources",
   "source_path": "cn_all.m3u8",
   "category": "live_m3u",
-  "size": 74112,
-  "sha": "8548a9477c73",
-  "validate": "344 streams",
+  "size": 78225,
+  "sha": "8b069ccbf47f",
+  "validate": "368 streams",
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/m3u/best-fan-iptv-sources__cn_cctv.m3u8",
   "source": "best-fan/iptv-sources",
   "source_path": "cn_cctv.m3u8",
   "category": "live_m3u",
-  "size": 31620,
-  "sha": "20e7921f5982",
-  "validate": "147 streams",
+  "size": 34764,
+  "sha": "0e957169cab7",
+  "validate": "165 streams",
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/m3u/best-fan-iptv-sources__cn_province.m3u8",
   "source": "best-fan/iptv-sources",
   "source_path": "cn_province.m3u8",
   "category": "live_m3u",
-  "size": 42108,
-  "sha": "acd769a773ce",
-  "validate": "195 streams",
+  "size": 42634,
+  "sha": "299f69aa446f",
+  "validate": "199 streams",
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/m3u/hujingguang-ChinaIPTV__Global.m3u8",
@@ -70,7 +70,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 2,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -84,8 +84,8 @@
   "validate": "12 streams",
   "stream_test": {
    "tested": 8,
-   "ok": 3,
-   "at": "2026-11-29T02:42:58Z"
+   "ok": 2,
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -100,7 +100,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -115,7 +115,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -130,7 +130,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -145,7 +145,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -160,7 +160,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -175,7 +175,7 @@
   "stream_test": {
    "tested": 1,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -190,7 +190,7 @@
   "stream_test": {
    "tested": 1,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -205,7 +205,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 6,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -220,7 +220,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 2,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -235,7 +235,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 6,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -250,7 +250,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 5,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -265,7 +265,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 4,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -280,7 +280,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -295,7 +295,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 1,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -310,7 +310,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -319,15 +319,15 @@
   "source": "hujingguang/ChinaIPTV",
   "source_path": "cnTV_AutoUpdate.m3u8",
   "category": "live_m3u",
-  "size": 8400,
-  "sha": "597710dfbf45",
+  "size": 8443,
+  "sha": "a346016500aa",
   "validate": "51 streams",
   "stream_test": {
    "tested": 8,
    "ok": 1,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/m3u/hujingguang-ChinaIPTV__otherCountry.m3u8",
@@ -340,7 +340,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 5,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -355,7 +355,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 6,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -370,7 +370,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -379,15 +379,15 @@
   "source": "iptv-org/iptv",
   "source_path": "streams/cn.m3u",
   "category": "live_m3u",
-  "size": 58678,
-  "sha": "44703e89d853",
-  "validate": "517 streams",
+  "size": 58831,
+  "sha": "82fc64e0665a",
+  "validate": "518 streams",
   "stream_test": {
    "tested": 8,
    "ok": 4,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-28T03:35:48Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/m3u/iptv-org-iptv__streams_cn_cctv.m3u",
@@ -400,7 +400,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-11-12T02:34:01Z"
  },
@@ -415,7 +415,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-13T08:58:48Z"
  },
@@ -430,7 +430,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-13T08:58:48Z"
  },
@@ -445,7 +445,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-13T08:58:48Z"
  },
@@ -454,30 +454,30 @@
   "source": "yy-niuma/live-tv",
   "source_path": "output/all_merged.m3u",
   "category": "live_m3u",
-  "size": 360205,
-  "sha": "6bd4f33ebb27",
-  "validate": "1456 streams",
+  "size": 366937,
+  "sha": "0de5da47d41a",
+  "validate": "1467 streams",
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/m3u/yy-niuma-live-tv__output_hk_merged.m3u",
   "source": "yy-niuma/live-tv",
   "source_path": "output/hk_merged.m3u",
   "category": "live_m3u",
-  "size": 19439,
-  "sha": "8990ddcfac3d",
-  "validate": "81 streams",
+  "size": 19819,
+  "sha": "50fa7c105597",
+  "validate": "80 streams",
   "stream_test": {
    "tested": 8,
-   "ok": 4,
-   "at": "2026-11-29T02:42:58Z"
+   "ok": 3,
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/txt/4yt1k-m3u-autoupdate__output_result.txt",
@@ -490,7 +490,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 1,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-14T00:40:38Z"
  },
@@ -500,25 +500,25 @@
   "source_path": "py/TV/output/ipv4/deduplicate_stats.txt",
   "category": "live_txt",
   "size": 140,
-  "sha": "a6946b277d4b",
+  "sha": "9ca972022d53",
   "validate": "0 url lines",
   "stream_test": null,
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/txt/adminouyang-231006__py_TV_output_ipv4_result.txt",
   "source": "adminouyang/231006",
   "source_path": "py/TV/output/ipv4/result.txt",
   "category": "live_txt",
-  "size": 147723,
-  "sha": "41ea5d65a6c1",
-  "validate": "1191 url lines",
+  "size": 143236,
+  "sha": "9fda0fc0ae84",
+  "validate": "1052 url lines",
   "stream_test": {
    "tested": 8,
-   "ok": 6,
-   "at": "2026-11-29T02:42:58Z"
+   "ok": 5,
+   "at": "2026-11-30T02:59:53Z"
   },
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/txt/adminouyang-231006__py_TV_output_ipv4_标清源.txt",
@@ -531,7 +531,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -541,10 +541,10 @@
   "source_path": "py/TV/output/ipv6/deduplicate_stats.txt",
   "category": "live_txt",
   "size": 135,
-  "sha": "c2b5669dd055",
+  "sha": "55ed4435a26a",
   "validate": "0 url lines",
   "stream_test": null,
-  "updated": "2026-11-29T02:42:45Z"
+  "updated": "2026-11-30T02:59:34Z"
  },
  {
   "file": "live/txt/adminouyang-231006__tvbox_直播源_live.txt",
@@ -557,7 +557,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -572,7 +572,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 8,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -587,7 +587,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -602,7 +602,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -628,7 +628,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 1,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -643,7 +643,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -658,7 +658,7 @@
   "stream_test": {
    "tested": 8,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-11T11:52:52Z"
  },
@@ -673,7 +673,7 @@
   "stream_test": {
    "tested": 3,
    "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-13T08:58:48Z"
  },
@@ -687,8 +687,8 @@
   "validate": "636 url lines",
   "stream_test": {
    "tested": 8,
-   "ok": 0,
-   "at": "2026-11-29T02:42:58Z"
+   "ok": 8,
+   "at": "2026-11-30T02:59:53Z"
   },
   "updated": "2026-10-13T08:58:48Z"
  },
