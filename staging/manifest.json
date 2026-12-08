@@ -319,15 +319,15 @@
   "source": "hujingguang/ChinaIPTV",
   "source_path": "cnTV_AutoUpdate.m3u8",
   "category": "live_m3u",
-  "size": 13529,
-  "sha": "3629612fef30",
-  "validate": "63 streams",
+  "size": 13372,
+  "sha": "59f61d582a1a",
+  "validate": "61 streams",
   "stream_test": {
    "tested": 8,
    "ok": 1,
    "at": "2026-12-05T03:11:02Z"
   },
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/m3u/hujingguang-ChinaIPTV__otherCountry.m3u8",
@@ -379,15 +379,15 @@
   "source": "iptv-org/iptv",
   "source_path": "streams/cn.m3u",
   "category": "live_m3u",
-  "size": 58495,
-  "sha": "db912c38ab1b",
-  "validate": "517 streams",
+  "size": 58713,
+  "sha": "32311c6e8e3b",
+  "validate": "519 streams",
   "stream_test": {
    "tested": 8,
    "ok": 3,
    "at": "2026-12-05T03:11:02Z"
   },
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/m3u/iptv-org-iptv__streams_cn_cctv.m3u",
@@ -454,30 +454,30 @@
   "source": "yy-niuma/live-tv",
   "source_path": "output/all_merged.m3u",
   "category": "live_m3u",
-  "size": 372256,
-  "sha": "0c4bc771d3cc",
-  "validate": "1484 streams",
+  "size": 382149,
+  "sha": "d2fcd14731f1",
+  "validate": "1511 streams",
   "stream_test": {
    "tested": 8,
    "ok": 8,
    "at": "2026-12-05T03:11:02Z"
   },
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/m3u/yy-niuma-live-tv__output_hk_merged.m3u",
   "source": "yy-niuma/live-tv",
   "source_path": "output/hk_merged.m3u",
   "category": "live_m3u",
-  "size": 25115,
-  "sha": "d7721130c724",
-  "validate": "96 streams",
+  "size": 24285,
+  "sha": "3ec1ced0c2df",
+  "validate": "94 streams",
   "stream_test": {
    "tested": 8,
    "ok": 3,
    "at": "2026-12-05T03:11:02Z"
   },
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/txt/4yt1k-m3u-autoupdate__output_result.txt",
@@ -500,25 +500,25 @@
   "source_path": "py/TV/output/ipv4/deduplicate_stats.txt",
   "category": "live_txt",
   "size": 140,
-  "sha": "cfca44106621",
+  "sha": "d06589a407fd",
   "validate": "0 url lines",
   "stream_test": null,
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/txt/adminouyang-231006__py_TV_output_ipv4_result.txt",
   "source": "adminouyang/231006",
   "source_path": "py/TV/output/ipv4/result.txt",
   "category": "live_txt",
-  "size": 156633,
-  "sha": "753518f86675",
-  "validate": "1441 url lines",
+  "size": 161106,
+  "sha": "5ba345f87264",
+  "validate": "1446 url lines",
   "stream_test": {
    "tested": 8,
    "ok": 6,
    "at": "2026-12-05T03:11:02Z"
   },
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/txt/adminouyang-231006__py_TV_output_ipv4_标清源.txt",
@@ -541,10 +541,10 @@
   "source_path": "py/TV/output/ipv6/deduplicate_stats.txt",
   "category": "live_txt",
   "size": 135,
-  "sha": "7be0676c1c4e",
+  "sha": "fad4d3a0d761",
   "validate": "0 url lines",
   "stream_test": null,
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "live/txt/adminouyang-231006__tvbox_直播源_live.txt",
@@ -1918,11 +1918,11 @@
   "source": "qist/tvbox",
   "source_path": "dianshi.json",
   "category": "vod_json",
-  "size": 42453,
-  "sha": "e010eb0ee1d9",
+  "size": 42300,
+  "sha": "ef1400e5f916",
   "validate": "json ok",
   "stream_test": null,
-  "updated": "2026-12-07T02:55:41Z"
+  "updated": "2026-12-08T07:19:21Z"
  },
  {
   "file": "vod/py/adminouyang-231006__py_TV_EPG_epg.py",
